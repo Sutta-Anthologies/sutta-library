@@ -23,8 +23,14 @@ Our aim is to make these thematic collections available in a wide variety of lan
 * Respect for differing interpretations.
 * Open and constructive collaboration.
 
-## Community
+## Invitation to Language Leads and Reviewers
 
-We welcome anyone interested in contributing to the understanding and dissemination of the early Buddhist teachings.
+We are seeking native-language speakers who are interested in taking responsibility for language editions of our sutta anthologies.
 
-May this collective endeavor contribute to the understanding and practice of the Dhamma.
+AI-assisted draft translations have already been prepared in several languages. Our immediate need is for human reviewers who can refine these translations for accuracy, clarity, naturalness, and fidelity to the Dhamma.
+
+We particularly welcome individuals who are willing to take ownership of a language edition and guide it toward completion, either independently or with other volunteers.
+
+No programming or technical knowledge of GitHub is required. Contributors may work with editable manuscripts, and the project editor will coordinate and integrate their revisions.
+
+All contributions are offered in the spirit of dāna (generosity), with the aspiration of making the Buddha’s teachings accessible to practitioners throughout the world.
